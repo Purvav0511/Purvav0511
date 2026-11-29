@@ -11,7 +11,7 @@ I'm a software engineer who just loves building things. That moment when a pipel
 ### 😄 Joke of the day
 
 <!--JOKE:START-->
-> The best thing about a Boolean is that even if you're wrong, you're only off by a bit.
+> Why was the data pipeline so calm? It knew how to let things flow.
 <!--JOKE:END-->
 
 <sub>A fresh one every morning, courtesy of a tiny GitHub Action.</sub>
